@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <h2>📋 Travel Feedback Dashboard</h2>
+
+  <div id="stats">
+    <p>Total Feedbacks: <span id="total"></span></p>
+    <p>Average Rating: <span id="avg"></span></p>
+    <p>Most Popular Destination: <span id="popular"></span></p>
+  </div>
+
+  <canvas id="ratingChart" width="400" height="200"></canvas>
+
+  <h3>All Feedbacks</h3>
+  <table id="feedbackTable">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>From</th>
+        <th>To</th>
+        <th>Date</th>
+        <th>Feedback</th>
+        <th>Rating</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>

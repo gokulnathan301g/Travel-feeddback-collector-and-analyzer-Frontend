@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Travel Feedback Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>🌍 Travel Feedback Form</h2>
+
+  <form id="feedbackForm">
+    <label>Name:</label>
+    <input type="text" name="name" required>
+
+    <label>From:</label>
+    <input type="text" name="from" required>
+
+    <label>To:</label>
+    <input type="text" name="to" required>
+
+    <label>Date of Travel:</label>
+    <input type="date" name="dateOfTravel" required>
+
+    <label>Feedback:</label>
+    <textarea name="feedback" required></textarea>
+
+    <label>Rating (1–5):</label>
+    <input type="number" name="rating" min="1" max="5" required>
+
+    <button type="submit">Submit Feedback</button>
+  </form>
+
+  <p id="msg"></p>
+
+  <a href="login.html" class="admin-link">🔐 Admin Login</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
